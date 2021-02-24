@@ -8,8 +8,4 @@ Welcome to the gurigo_repo wiki!
 1. 번호목록
 > 하위목록
 
-***
-'''
-python
-'''
 $$ X=\sum\limit_{i=1}{n} $$
