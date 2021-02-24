@@ -3,7 +3,7 @@ Welcome to the gurigo_repo wiki!
 ## 중간제목
 ### 소제목
 **굵게**
-_기울임_
+<br>_기울임_
 * 목록
 1. 번호목록
 > 하위목록
