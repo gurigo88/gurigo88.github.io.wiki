@@ -12,3 +12,4 @@ Welcome to the gurigo_repo wiki!
 '''
 python
 '''
+$$X=\sum\limit_{i=1}{n}$$
