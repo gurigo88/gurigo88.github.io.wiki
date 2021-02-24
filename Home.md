@@ -9,3 +9,5 @@ Welcome to the gurigo_repo wiki!
 > 하위목록
 
 $$ X=\sum\limit_{i=1}{n} $$
+
+$$\sum (\alpha \pm \beta)$$
