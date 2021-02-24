@@ -13,3 +13,8 @@ $$ X=\sum\limit_{i=1}{n} $$
 $$
 \sum (\alpha \pm \beta)
 $$
+
+$ \begin{bmatrix}
+a & b \\\\ 
+c & d
+\end{bmatrix}$
