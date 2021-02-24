@@ -9,3 +9,6 @@ Welcome to the gurigo_repo wiki!
 > 하위목록
 
 ***
+'''
+python
+'''
