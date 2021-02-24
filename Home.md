@@ -10,4 +10,6 @@ Welcome to the gurigo_repo wiki!
 
 $$ X=\sum\limit_{i=1}{n} $$
 
-$$\sum (\alpha \pm \beta)$$
+$$
+\sum (\alpha \pm \beta)
+$$
